@@ -1,0 +1,15 @@
+{
+  "uuid": "gnome-companion@gallustech.dev",
+  "name": "GNOME Companion",
+  "description": "Pont léger et indicateur Top Bar pour le compagnon IA local et collaboratif GNOME Companion.",
+  "shell-version": [
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "url": "https://github.com/gallustech/gnome-companion",
+  "version": 1
+}

@@ -1,0 +1,28 @@
+[package]
+name = "companion-daemon"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "GNOME Companion local D-Bus daemon (BYOK LLM, security engine, environment discovery)"
+
+[[bin]]
+name = "gnome-companion-daemon"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", features = ["serde"] }
+dirs = "6"
+futures-util = "0.3"
+oo7 = { version = "0.5", default-features = false, features = ["tokio", "openssl_crypto"] }
+quick-xml = "0.37"
+reqwest = { version = "0.12", default-features = false, features = ["json", "stream", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+toml = "0.8"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+url = "2"
+uuid = { version = "1", features = ["v4"] }
+zbus = { version = "5", default-features = false, features = ["tokio"] }

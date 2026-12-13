@@ -1,0 +1,13 @@
+[Unit]
+Description=GNOME Companion Local D-Bus Daemon
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/gnome-companion-daemon serve
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=graphical-session.target
